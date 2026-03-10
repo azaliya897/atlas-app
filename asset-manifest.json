@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/atlas-app/static/css/main.9d455452.css",
+    "main.js": "/atlas-app/static/js/main.5a426298.js",
+    "static/js/453.1614e602.chunk.js": "/atlas-app/static/js/453.1614e602.chunk.js",
+    "index.html": "/atlas-app/index.html",
+    "main.9d455452.css.map": "/atlas-app/static/css/main.9d455452.css.map",
+    "main.5a426298.js.map": "/atlas-app/static/js/main.5a426298.js.map",
+    "453.1614e602.chunk.js.map": "/atlas-app/static/js/453.1614e602.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.9d455452.css",
+    "static/js/main.5a426298.js"
+  ]
+}
