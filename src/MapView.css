@@ -1,0 +1,53 @@
+.mapview__filters { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 24px; align-items: center; }
+
+.mapview__search {
+  padding: 9px 16px;
+  border: 1.5px solid #d4c9b0;
+  border-radius: 10px;
+  background: #fff;
+  font-family: 'Lato', sans-serif;
+  font-size: 14px;
+  outline: none;
+  width: 210px;
+  transition: border-color 0.2s;
+  color: #1a1a2e;
+}
+.mapview__search:focus { border-color: #1a1a2e; }
+
+.filter-btn {
+  padding: 7px 14px;
+  border-radius: 20px;
+  border: 1.5px solid #d4c9b0;
+  background: #fff;
+  font-family: 'Lato', sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s;
+  text-transform: uppercase;
+  color: #6b7280;
+}
+.filter-btn:hover, .filter-btn--active { background: #1a1a2e; border-color: #1a1a2e; color: #f5f0e8; }
+
+.mapview__grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(155px, 1fr)); gap: 12px; }
+
+.country-card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 16px;
+  border: 2px solid transparent;
+  cursor: default;
+  transition: all 0.2s;
+  position: relative;
+  overflow: hidden;
+}
+.country-card--visited { border-color: #1a1a2e; cursor: pointer; }
+.country-card--visited:hover { transform: translateY(-3px); box-shadow: 0 8px 24px #1a1a2e18; }
+
+.country-card__bar { position: absolute; top: 0; left: 0; right: 0; height: 3px; border-radius: 12px 12px 0 0; }
+.country-card__badge { position: absolute; top: 10px; right: 10px; background: #1a1a2e; color: #fbbf24; border-radius: 6px; font-size: 10px; font-weight: 700; padding: 2px 6px; }
+.country-card__flag { font-size: 32px; margin-bottom: 8px; }
+.country-card__name { font-weight: 700; font-size: 14px; color: #1a1a2e; margin-bottom: 2px; }
+.country-card__continent { font-size: 11px; color: #9ca3af; text-transform: uppercase; }
+.country-card__stars { margin-top: 8px; font-size: 11px; color: #fbbf24; }
+.country-card__mood { position: absolute; bottom: 10px; right: 10px; font-size: 18px; }

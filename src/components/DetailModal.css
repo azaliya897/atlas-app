@@ -1,0 +1,42 @@
+.overlay {
+  position: fixed; inset: 0; background: #2b2d4288; z-index: 50;
+  display: flex; align-items: center; justify-content: center; padding: 20px;
+  animation: fadeIn 0.2s ease;
+}
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+
+.modal {
+  background: #fff; border-radius: 20px; padding: 36px;
+  max-width: 380px; width: 100%; position: relative;
+  text-align: center;
+  box-shadow: 0 20px 60px #0003;
+  animation: slideUp 0.22s cubic-bezier(.34,1.56,.64,1);
+}
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(16px) scale(0.97); }
+  to   { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.modal__close {
+  position: absolute; top: 14px; right: 14px;
+  width: 30px; height: 30px; border-radius: 50%;
+  border: none; background: #eef0f5; color: #8d99ae;
+  font-size: 14px; cursor: pointer; transition: background 0.2s;
+}
+.modal__close:hover { background: #d1d5e0; }
+
+.modal__flag { font-size: 60px; margin-bottom: 12px; line-height: 1; }
+.modal__name { font-family: 'Playfair Display', serif; font-size: 26px; font-weight: 900; color: #2b2d42; margin-bottom: 8px; }
+.modal__meta { font-size: 15px; color: #8d99ae; margin-bottom: 16px; }
+.modal__note {
+  background: #eef0f5; border-radius: 12px; padding: 14px;
+  font-size: 14px; color: #2b2d42; line-height: 1.6;
+  font-style: italic; margin-bottom: 24px;
+}
+.modal__delete {
+  width: 100%; padding: 12px; background: transparent;
+  border: 1.5px solid #ffb3b3; border-radius: 10px;
+  color: #e63946; font-size: 14px; font-weight: 700;
+  cursor: pointer; transition: all 0.2s;
+}
+.modal__delete:hover { background: #e63946; color: #fff; border-color: #e63946; }
